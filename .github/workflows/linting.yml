@@ -3,7 +3,7 @@ name: pre-commit
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: ["main"]
 
 jobs:
   pre-commit:
@@ -11,4 +11,6 @@ jobs:
     steps:
     - uses: actions/checkout@v4.3.0
     - uses: actions/setup-python@v5.6.0
+      with:
+        python-version: '3.13'
     - uses: pre-commit/action@v3.0.1
